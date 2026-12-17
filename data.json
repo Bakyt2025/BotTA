@@ -487,6 +487,12 @@
             "hasGPS": false
         },
         {
+            "name": "Nova (Улица Адышева, 20, 0704205105)",
+            "code": "NEW",
+            "coords": "0,0",
+            "hasGPS": false
+        },
+        {
             "name": "Nuoken magazin bajana bazar ( )",
             "code": "000000205",
             "coords": "",
